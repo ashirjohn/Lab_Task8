@@ -1,0 +1,115 @@
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #26333b;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 15px #0000000d;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  color: #142b3b;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #26333b;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(90deg, rgba(9, 25, 37, .86), rgba(9, 25, 37, .28)),
+              url('https://i.natgeofe.com/n/6df2d841-921a-481e-84c2-1a0649e785a3/hunza-valley-pakistan.jpg') center/cover;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.08;
+}
+
+.hero-text {
+  max-width: 580px;
+  font-size: 1.1rem;
+  color: #f1f1f1;
+}
+
+/* Sections */
+.section-padding {
+  padding: 85px 0;
+}
+
+.section-subtitle {
+  color: #c69b5b;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  color: #142b3b;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+/* Package Cards */
+.package-card {
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #142b3b12;
+}
+
+.package-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.package-price {
+  color: #142b3b;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.package-price small {
+  color: #78838a;
+  font-size: .8rem;
+  font-weight: 400;
+}
+
+.custom-card {
+  background: #142b3b;
+  color: #fff;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+/* Footer */
+.site-footer {
+  background: #0d202d;
+  color: #d8e0e5;
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.footer-brand span {
+  color: #c69b5b;
+}
